@@ -25,3 +25,20 @@ venv
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build and test output
+__pycache__/
+.pytest_cache/
+.coverage
+
+# Editor, system and log files
+Thumbs.db
