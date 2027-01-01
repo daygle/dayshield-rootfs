@@ -1,0 +1,5 @@
+paths:
+  .github/workflows/build-release.yml:
+    ignore:
+      - 'shellcheck reported issue in this script: SC2129:.+'
+      - 'shellcheck reported issue in this script: SC2086:.+'
